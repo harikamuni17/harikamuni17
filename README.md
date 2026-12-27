@@ -61,12 +61,14 @@ I am a **Computer Science undergraduate** interested in **artificial intelligenc
 
 ---
 
-## GitHub activity
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harikamuni17&theme=default" alt="GitHub contribution summary" width="100%" />
-  <img src="https://streak-stats.demolab.com?user=harikamuni17&theme=default&hide_border=true" alt="GitHub contribution streak" />
-</p>
+## My GitHub Analytics
+<div align="center">
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harikamuni17&theme=dark" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=harikamuni17&theme=dark" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harikamuni17theme=dark" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harikamuni17&theme=dark"/>
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=harikamuni17theme=dark" />
+</div>
 
 ## Contribution graph
 
