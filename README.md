@@ -65,9 +65,9 @@ I am a **Computer Science undergraduate** interested in **artificial intelligenc
 <div align="center">
   <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harikamuni17&theme=dark" />
   <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=harikamuni17&theme=dark" />
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harikamuni17theme=dark" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harikamuni17&theme=dark" />
   <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harikamuni17&theme=dark"/>
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=harikamuni17theme=dark" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=harikamuni17&theme=dark" />
 </div>
 
 ## Contribution graph
